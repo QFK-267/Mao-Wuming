@@ -13,7 +13,7 @@
 
 **この本文のこのバージョンと関連画像は *[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.ja)* ライセンスを使用しています。**
 
-**[完整法律条款（English）/ Complete legal terms (English) / 完全な法律条項（英語）](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode)**
+**[完整法律条款（English）/ Complete legal terms (English) / 完全な法律条項（English）](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode)**
 
 
 ## 更新日志：
