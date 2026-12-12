@@ -16,7 +16,7 @@
 **[完整法律条款（English）/ Complete legal terms (English) / 完全な法律条項（English）](https://creativecommons.org/licenses/by-nc-sa/4.0/legalcode)**
 
 
-## 更新日志：
+## 更新日志
 
 ***0.2.1b-R3-HF1***
 
@@ -35,6 +35,7 @@
 * 改一些**错别字**和逻辑上的**小问题**
 * Updated description of **益洲** to reflect it as a warm water town instead of a regular small island（这条GitHub副驾驶写的）
 * 去掉一些傻逼**冒号**
+* 去掉上面漏了的**冒号**
 * 修改南洲地理位置与文字不符问题
 * 什么你问我为什么不开HF2
 * 答案很简单
