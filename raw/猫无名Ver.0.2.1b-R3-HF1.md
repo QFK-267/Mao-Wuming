@@ -2,10 +2,10 @@
 
 **猫无名。**
 
-**by 𝑭𝒍𝒊𝒈𝒉𝒕. 𝑨𝟑𝟐𝟎𝒏𝒆𝒐**
+**by 𝑭𝒍𝒊𝒈𝒉𝒕.𝑨𝟑𝟐𝟎𝒏𝒆𝒐**
 
 
-### 声明 / License / ライセンス
+### 协议 / License / ライセンス
 
 **本文的此版本及相关图像使用 *[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.zh-hans)* 协议。**
 
@@ -23,6 +23,7 @@
 * 修改**褚国**设定
 * 加上更多**~~垃圾袋~~**玩笑
 * 小**削**技能
+* 修改前面的**日志**
 * 修改**声明**部分
 * 修改**无名食肆**部分
 * 修改**世界观**部分
@@ -32,8 +33,11 @@
 * p0.png**已弃用**，但仍可访问
 * **设定图**升级
 * 改一些**错别字**和逻辑上的**小问题**
-* Updated description of **益洲** to reflect it as a warm water town instead of a regular small island
+* Updated description of **益洲** to reflect it as a warm water town instead of a regular small island（这条GitHub副驾驶写的）
 * 修改南洲地理位置与文字不符问题
+* 什么你问我为什么不开HF2
+* 答案很简单
+* 懒。
 
 ***0.2.1b-R3***
 
@@ -195,14 +199,14 @@
 总结下来就是…喵。
 
 
-## 编者按：
+## 编者按
 
 
 > 1. 本设定修为 灵根相关体系使用《凡人修仙传》体系。
 >
 > 2. 鲁迅NB！！！（
 >
-> 3. 使用Apple备忘录辅助编写，但也兼容普通markdown编辑器。
+> 3. 使用Apple备忘录以及GitHub编辑器编写，但也兼容普通markdown编辑器。
 
 
 ```by
@@ -210,7 +214,9 @@ QFK_267（qfk267@gmail.com）（主要编写+设定图微调）&
 TZQ（）（灵感提供）&
 元宝AI（yb.tencent.com）（早期框架编写）&
 大肥鱼（chat.deepseek.com）（实机测试+灵感提供）&
-ChatGPT（chatgpt.com）（设定图生成）&
-Apple（备忘录软件提供）（apple.com）&Documents by Readdle（readdle.com）
+ChatGPT（chatgpt.com）（设定图生成以及审查语法）&
+Apple（apple.com）（备忘录软件提供）&
+GitHub（github.com）（托管服务以及在线编辑服务）&
+Documents by Readdle（readdle.com）（iOS文件管理器提供）
 …排名不分先后喵
 ```
