@@ -1,4 +1,4 @@
-# 猫无名 (Mao-Wuming)
+# 猫无名 (Mao-Wuming / Cat-NameLess,CNL)
 
 OC设定文档 **Ver.0.2.1b-R3-HF1**
 
