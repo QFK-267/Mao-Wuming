@@ -4,7 +4,7 @@ OC设定文档 **Ver.0.2.1b-R3-HF1**
 
 主文件：[`CNL_Ver.0.2.1b-R3-HF1.md`](raw/CNL_Ver.0.2.1b-R3-HF1.md)
 
-附赠一个MCJE皮肤（由Lumen Weaver AI生成）：[`MCSkin_CNL_64.png`](raw/Attachments/MCSkin_CNL_64.png)
+附赠一个MCJE皮肤（由Lumen Weaver AI生成，我修改）：[`MCSkin_CNL_64.png`](raw/Attachments/MCSkin_CNL_64.png)
 
 这里是两张壁纸：[`Backgrounds/`](raw/Attachments/Backgrounds)
 
