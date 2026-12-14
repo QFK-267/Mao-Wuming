@@ -6,7 +6,7 @@ OC设定文档 **Ver.0.2.1b-R3-HF1**
 
 附赠一个MCJE皮肤（由Lumen Weaver AI生成）：[`MCSkin_CNL_64.png`](raw/Attachments/MCSkin_CNL_64.png)
 
-这里是两张壁纸：[Backgrounds/](raw/Attachments/Backgrounds)
+这里是两张壁纸：[`Backgrounds/`](raw/Attachments/Backgrounds)
 
 这里是ChatGPT生成的猫无名系列身份证件：[`CNL_Identity_Documents/`](raw/Attachments/CNL_Identity_Documents)
 
