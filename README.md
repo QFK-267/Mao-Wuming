@@ -2,7 +2,7 @@
 
 OC设定文档 **Ver.0.2.1b-R3-HF1**
 
-主文件：[`CNL_Ver.0.2.1b-R3-HF1.md`](raw/CNL_Ver.0.2.1b-R3-HF1.md)
+主文件：[`CNL_Ver.0.2.1b-R3-HF1.md`](raw/CNL_Ver.0.3.0.md)
 
 附赠一个MCJE皮肤（由Lumen Weaver AI生成，我修改）：[`MCSkin_CNL_64.png`](raw/Attachments/MCSkin_CNL_64.png)
 
@@ -10,7 +10,7 @@ OC设定文档 **Ver.0.2.1b-R3-HF1**
 
 这里是ChatGPT生成的猫无名系列身份证件：[`CNL_Identity_Documents/`](raw/Attachments/CNL_Identity_Documents)
 
-zip（更新可能不及时，建议还是clone）：[`猫无名Ver.0.2.1b-R3-HF1.zip`](猫无名Ver.0.2.1b-R3-HF1.zip)
+zip（已过时）：[`猫无名Ver.0.2.1b-R3-HF1.zip`](猫无名Ver.0.2.1b-R3-HF1.zip)
 
 ---
 
