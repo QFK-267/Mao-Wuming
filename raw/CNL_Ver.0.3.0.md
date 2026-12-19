@@ -229,6 +229,7 @@ TZQ（）（灵感提供）&
 ChatGPT（chatgpt.com）（相关图片生成以及审查语法，寻找逻辑错误）&
 Apple（apple.com）（备忘录软件提供）&
 GitHub（github.com）（托管服务以及在线编辑服务）&
-Documents by Readdle（readdle.com）（iOS文件管理器提供）
+Documents by Readdle（readdle.com）（iOS文件管理器提供）&
+Claude Code（claude.ai/code）（逻辑审查与文稿修正）
 …排名不分先后喵
 ```
